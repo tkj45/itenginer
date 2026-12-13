@@ -26,6 +26,7 @@ Homestead.json
 
 /public/build
 /storage/pail
+/database/*.sqlite
 .env.backup
 .env.production
 .phpactor.json

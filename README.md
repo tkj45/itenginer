@@ -7,6 +7,8 @@ Template halaman profil tenaga IT rumah sakit berbasis Laravel. Halaman awal mem
 ```powershell
 composer install
 Copy-Item .env.example .env
+if (-not (Test-Path database\database.sqlite)) { New-Item database\database.sqlite -ItemType File }
+php artisan migrate
 php artisan key:generate
 php artisan serve
 ```
