@@ -180,7 +180,7 @@
         <span class="brand-mark" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none"><path d="M12 3v18M3 12h18" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
         </span>
-        <span><span class="brand-name">MED<span style="color: var(--blue)">TECH</span></span><span class="brand-caption">Teknologi untuk pelayanan</span></span>
+        <span><span class="brand-name">SAN<span style="color: var(--blue)">TECH</span></span><span class="brand-caption">Teknologi untuk pelayanan</span></span>
     </a>
     <nav class="nav" aria-label="Navigasi utama">
         <a href="#layanan">Layanan</a>

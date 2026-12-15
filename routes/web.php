@@ -5,10 +5,10 @@ use Illuminate\Support\Facades\Route;
 Route::get('/', function () {
     return view('profil', [
         'profile' => [
-            'name' => 'Andi Pratama',
+            'name' => 'Tukijo',
             'role' => 'IT Support Rumah Sakit',
             'department' => 'Instalasi Teknologi Informasi',
-            'email' => 'andi.pratama@rumahsakit.id',
+            'email' => 'ujelab45@gmail.com',
             'experience' => '5+ tahun',
             'availability' => 'Siap membantu',
         ],
